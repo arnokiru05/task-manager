@@ -1,0 +1,11 @@
+{
+  "name": "task-manager",
+  "homepage": "https://arnokiru05.github.io/task-manager",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  }
+}
