@@ -1,3 +1,5 @@
+This is a learning project that undertakes the aim of gaining some experience on web development.A full-stack task management app built with React. Features include adding, completing, and deleting tasks, filtering by status, live task counts, and persistent data via localStorage. Built using React hooks:useState, useEffect and deployed via GitHub Pages.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
